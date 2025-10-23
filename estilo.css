@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Nunito", sans-serif;
+  font-weight: 600;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.botones{
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Un poco más de separación */
+}
+
+.btn{
+  text-decoration: none;
+  padding: 18px 50px;
+  font-size: 1.5rem;
+  font-weight: 700; /* Un poco más grueso */
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #fff;
+  border: none; /* Quitamos bordes por defecto */
+
+  /* Usamos la variable de color definida abajo */
+  background: var(--clr); 
+  
+  /* Sombra inicial más suave y moderna */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+  
+  /* Transición más suave (ease-in-out) */
+  transition: all 0.3s ease-in-out; 
+}
+
+.btn i{
+  margin-right: 12px;
+  font-size: 1.5rem; /* Mismo tamaño que el texto */
+  /* Añadimos transición al ícono también */
+  transition: transform 0.3s ease-in-out;
+}
+
+/* --- NUEVO EFECTO HOVER --- */
+
+.btn:hover{
+  /* Levantamos y escalamos ligeramente el botón */
+  transform: translateY(-4px) scale(1.03); 
+  
+  /* Sombra 1: El "Glow" con el color del botón.
+    Sombra 2: Una sombra base más oscura para profundidad.
+  */
+  box-shadow: 0 10px 25px var(--clr-shadow), 
+              0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hacemos que el ícono también escale un poco */
+.btn:hover i {
+  transform: scale(1.1);
+}
+
+/* --- VARIABLES DE COLOR --- */
+
+/* X / Twitter */
+.btn-1{
+  --clr: #1DA1F2;
+  /* Creamos una variable para la sombra con opacidad */
+  --clr-shadow: rgba(29, 161, 242, 0.4); 
+}
+
+/* ChatGPT */
+.btn-2{
+  --clr: #10A37F;
+  --clr-shadow: rgba(16, 163, 127, 0.4);
+}
+
+/* Pinterest */
+.btn-3{
+  --clr: #E60023;
+  --clr-shadow: rgba(230, 0, 35, 0.4);
+}
